@@ -1,0 +1,191 @@
+
+    
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+ 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | King Chimereze Tasie</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome gives us the icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Our own styles. Only about.css goes here, do not add port.css -->
+  <link rel="stylesheet" href="aboutport.css">
+</head>
+
+<body>
+
+  <!-- STEP 2: HEADER (logo on the left, links on the right) -->
+  <header class="site-header">
+    <a href="port.html"><img src="images/CRay.png" alt="My logo" class="site-logo"></a>
+
+    <nav class="site-menu">
+      <a href="port.html">HOME</a>
+      <!-- aria-current marks the page we are on, so the CSS makes it green -->
+      <a href="aboutport.css" aria-current="page">ABOUT</a>
+      <a href="resumeport.html">RESUME</a>
+      <a href="serviceport.html">SERVICES</a>
+      <a href="port.html#projects">PROJECTS</a>
+      <a href="contactport.html">CONTACT</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- STEP 3: INTRO (the big "About me" title) -->
+    <section class="intro">
+      <p class="crumbs"><a href="port.html">Home</a> / About</p>
+      <h1>About me</h1>
+      <p class="intro-text">
+        Full stack developer building fast, secure websites, from the first sketch to the live launch.
+      </p>
+    </section>
+
+   <!-- STEP 4: BIO (photo on the left, words on the right) -->
+    <section class="bio">
+
+      <figure class="portrait">
+        <!-- Change photo.jpg to your picture's real name -->
+        <img src="photo.jpg" alt="King Chimereze Tasie">
+        <figcaption class="badge">Open to hire and web projects</figcaption>
+      </figure>
+
+      <div class="bio-text">
+        <h2>I turn ideas into clean, responsive websites.</h2>
+        <p>
+          Hello, i'm a full stack web developer who loves turning ideas into clean , <br>
+          responsive, and user-friendly digital experience . I design the part people see (FRONTEND) and build the part that
+          keeps it running (BACKEND), I thrive on bringing complex projects to life.
+        </p>
+        <p>
+        Good code tells a story, and i'm here to write it with reliable solutions.
+        </p>
+
+        <!-- Quick facts: a label and a value on each row -->
+        <dl class="specs">
+          <div class="spec-row"><dt>LANGUAGES</dt><dd>English</dd><dd>French</dd></div>
+          <div class="spec-row"><dt>LOCATION</dt><dd>Port Harcourt , Rivers State, Nigeria</dd></div>
+          <div class="spec-row"><dt>PHONE</dt><dd>+234 9138499647</dd></div>
+          <div class="spec-row"><dt>EMAIL</dt><dd>ktasie6@gmail.com</dd></div>
+          <div class="spec-row"><dt>ROLE STATUES</dt><dd>Available for Freelance and Full-time</dd></div>
+          <div class="spec-row"><dt>EDUCATION</dt><dd>Bsc Physics, (IAUE)</dd></div>
+        </dl>
+      </div>
+
+    </section>
+
+<!-- STEP 5: SKILLS (rings in a row) -->
+    <section class="skills-band">
+      <h2>Skills and core strengths</h2>
+
+      <!-- This box holds all the rings and puts them side by side -->
+      <div class="rings-wrap">
+
+        <!-- Each ring-card is one ring with its label underneath.
+             style="--level: 95" is the percentage. Change the number to change the ring. -->
+        <div class="ring-card">
+          <div class="ring-circle" style="--level: 95"><span>95%</span></div>
+          <p>React.js and Next.js</p>
+        </div>
+
+        <div class="ring-card">
+          <div class="ring-circle" style="--level: 92"><span>92%</span></div>
+          <p>JavaScript and TypeScript</p>
+        </div>
+
+        <div class="ring-card">
+          <div class="ring-circle" style="--level: 98"><span>98%</span></div>
+          <p>Tailwind CSS and modern UI</p>
+        </div>
+
+        <div class="ring-card">
+          <div class="ring-circle" style="--level: 88"><span>88%</span></div>
+          <p>Node.js and Express API</p>
+        </div>
+
+        <div class="ring-card">
+          <div class="ring-circle" style="--level: 90"><span>90%</span></div>
+          <p>Python and Django</p>
+        </div>
+
+        <div class="ring-card">
+          <div class="ring-circle" style="--level: 86"><span>86%</span></div>
+          <p>PostgreSQL and Supabase</p>
+        </div>
+
+        <div class="ring-card">
+          <div class="ring-circle" style="--level: 92"><span>92%</span></div>
+          <p>Git and deployment</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- STEP 6: HOBBIES -->
+    <section class="hobbies">
+      <h2>What I enjoy outside code</h2>
+
+      <ul class="sticker-board">
+        <!-- --tint is the color of each sticker -->
+        <li style="--tint: #7c6cff"><i class="fa-solid fa-book-open"></i>Tech reading and articles</li>
+        <li style="--tint: #35c2ff"><i class="fa-solid fa-headphones"></i>Music and production</li>
+        <li style="--tint: #4cff2f"><i class="fa-solid fa-leaf"></i>Nature walks</li>
+        <li style="--tint: #19d3b4"><i class="fa-solid fa-earth-africa"></i>Polo</li>
+        <li style="--tint: #ffc233"><i class="fa-solid fa-film"></i>anime and sci-fi movies</li>
+        <li style="--tint: #ff7a8a"><i class="fa-solid fa-spa"></i>Mindfulness and growth</li>
+      </ul>
+    </section>
+
+    <!-- STEP 7: CONTACT BAND -->
+    <section class="cta">
+      <h2>Have a project in mind?</h2>
+      <p>Tell me what you want to build and I will help you plan it.</p>
+      <a href="contactport.html" class="cta-button">Contact me</a>
+    </section>
+
+  </main>
+
+  <!-- STEP 8: FOOTER -->
+  <footer class="footer">
+
+    <img src="images/CRay.png" alt="My logo" class="footer-logo">
+
+    <p class="footer-text">
+      Thanks for stopping by! Let's build modern, secure, and scalable web solutions together.
+    </p>
+
+    <!-- A div, not a nav, so it can never copy the header's styles -->
+    <div class="footer-nav">
+      <a href="port.html">HOME</a>
+      <a href="aboutport.html">ABOUT</a>
+      <a href="resumeport.html">RESUME</a>
+      <a href="serviceport.html">SERVICES</a>
+      <a href="port.html#projects">PROJECTS</a>
+      <a href="contactport.html">CONTACT</a>
+    </div>
+
+    <div class="footer-socials">
+      <a href="#" aria-label="GitHub"><img src="images/git.png" alt=""></a>
+      <a href="#" aria-label="X"><img src="images/X.png" alt=""></a>
+      <a href="#" aria-label="Facebook"><img src="images/fb.png" alt=""></i></a>
+      <a href="#" aria-label="Instagram"><img src="images/insta.png" alt=""></a>
+      <a href="#" aria-label="LinkedIn"><img src="images/lin.png" alt=""></a>
+    </div>
+
+    <hr class="footer-line">  
+
+    <p class="footer-copy">© 2026 King Chimereze Tasie. All Rights Reserved.</p>
+    <p class="footer-copy">Designed &amp; Engineered by <span class="highlight">King Chimereze Tasie</span></p>
+
+  </footer>
+
+</body>
+</html>

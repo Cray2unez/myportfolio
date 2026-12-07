@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | King Chimereze Tasie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="resumeport.css">
+</head>
+<body>
+
+  <!-- 1. HEADER: logo + menu -->
+  <header class="site-header">
+    <a href="port.html" class="logo"><img src="images/CRay.png" alt="King Chimereze Tasie logo"></a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="port.html">HOME</a>
+      <a href="aboutport.html">ABOUT</a>
+      <a href="resumeport.html" class="active">RESUME</a>
+      <a href="serviceport.html">SERVICES</a>
+      <a href="#">PROJECTS</a>
+      <a href="contactport.html">CONTACT</a>
+    </nav>
+  </header>
+
+  <!-- 2. BANNER -->
+  <section class="banner">
+    <p class="banner-tag">Career timeline</p>
+    <h1>Resume</h1>
+    <p class="banner-text">My professional journey so far: skills, education, training and the work I have done.</p>
+    <p class="crumbs"><a href="port.html">Home</a> / <span>Resume</span></p>
+  </section>
+
+  <!-- 3. MAIN CONTENT: profile on the left, timeline on the right -->
+  <main class="layout">
+
+    <aside class="profile">
+      <h2>Executive Summary</h2>
+      <p class="role">KING CHIMEREZE TASIE</p>
+      <p class="summary">With a strong foundation in Physics , i've evolved into full-stack  <br>
+    software development . My background gives me  deep <br>
+     technical problem-solving  capabilities, adaptable teamwork skills, and a drive <br>
+    engineer secure digital tools </p>
+
+      <ul class="contact">
+        <li>+234 9138499647</li>
+        <li>ktasie6@gmail.com</li>
+        <li>Port Harcourt, Nigeria</li>
+      </ul>
+
+      <h3>Skills</h3>
+      <div class="chips">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JAVASCRIPT</span>
+        <span>PYTHON</span>
+      </div>
+
+      <a href="#" class="btn">Download CV</a>
+    </aside>
+
+    <div class="timeline">
+
+                <section class="group">
+        <h2>Full Stack Web Development Certification</h2>
+        <article class="item">
+          <span class="date">2023 - 2024</span>
+        
+          <p class="place">Loctech IT Training Institute, Rivers State, Nigeria
+          <p>Comprehensive training in frontend and backend software development: <br>
+        React, Next.js, Node.js, Python, Django, PostgreSQL, and modern APIs.</p>
+        </article>
+      </section>
+
+
+
+      <section class="group">
+        <h2>Professional Experience</h2>
+        <article class="item">
+          <span class="date">2020 - 2023</span>
+          <h3>Sales  & Technical Operations </h3>
+          <p class="place">Dannyway Oil & Gas , Port Harcourt , Nigeria </p>
+          <p>I managed the records of sales and also Attended to Customers </p>
+        </article>
+        <article class="item">
+          <span class="date">2019 - 2020</span>
+          <h3>Chef </h3>
+          <p class="place">Hardy's Shawarma , Port Harcourt , Nigeria</p>
+          <p>Made a handful of Shawarma's and pizza,and i also managed the Companies Records</p>
+        </article>
+      </section>
+
+  
+
+      <section class="group">
+        <h2>Education</h2>
+        <article class="item">
+          <span class="date">2020 - 2024</span>
+          <h3>Bachelor of Physics (Bsc)</h3>
+          <p class="place">Ignatius Ajuru University of Education , Port Harcourt, Nigeria  </p>
+          <p>Physics</p>
+        </article>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- 4. SMALL SCRIPT: opens and closes the phone menu -->
+  <script>
+    const btn = document.getElementById("menuBtn");
+    const nav = document.getElementById("mainNav");
+    btn.addEventListener("click", function () {
+      const open = nav.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open);
+    });
+  </script>
+</body>
+</html>

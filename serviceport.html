@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | King Chimereze Tasie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="serviceport.css">
+</head>
+<body>
+
+  <!-- 1. HEADER -->
+  <header class="site-header">
+    <a href="port.html" class="logo"><img src="images/CRay.png" alt="King Chimereze Tasie logo"></a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="port.html">HOME</a>
+      <a href="aboutport.html">ABOUT</a>
+      <a href="resumeport.html">RESUME</a>
+      <a href="serviceport.html" class="active">SERVICES</a>
+      <a href="#">PROJECTS</a>
+      <a href="contactport.html">CONTACT</a>
+    </nav>
+  </header>
+
+  <!-- 2. BANNER -->
+  <section class="banner">
+    <p class="banner-tag">What I offer</p>
+    <h1>Services</h1>
+    <p class="banner-text">Need help with your next website or project? Here is how I can help you bring your idea to life.</p>
+    <p class="crumbs"><a href="port.html">Home</a> / <span>Services</span></p>
+  </section>
+
+  <!-- 3. SERVICE CARDS -->
+  <main class="services">
+
+    <article class="card">
+      <div class="icon">💻</div>
+      <h2>Web Development</h2>
+      <p>Building responsive, easy-to-use websites that look great on phones, tablets and computers.</p>
+      <a href="contactport.html" class="request">Request service <span>→</span></a>
+    </article>
+
+    <article class="card">
+      <div class="icon">🎨</div>
+      <h2>Frontend Development</h2>
+      <p>Creating clean, interactive and accessible pages with HTML, CSS and JavaScript.</p>
+      <a href="contactport.html" class="request">Request service <span>→</span></a>
+    </article>
+
+    <article class="card">
+      <div class="icon">⚙️</div>
+      <h2>Backend Development</h2>
+      <p>Developing secure server-side applications with reliable data storage and management.</p>
+      <a href="contactport.html" class="request">Request service <span>→</span></a>
+    </article>
+
+
+    <article class="card">
+      <div class="icon">🔍</div>
+      <h2>Testing and Debugging</h2>
+      <p>Finding and fixing bugs, improving speed, and making sure visitors have a smooth experience.</p>
+      <a href="contactport.html" class="request">Request service <span>→</span></a>
+    </article>
+
+    <article class="card">
+      <div class="icon">💡</div>
+      <h2>Consulting and Support</h2>
+      <p>Advice on website structure, maintenance, small edits and fixing technical problems.</p>
+      <a href="contactport.html" class="request">Request service <span>→</span></a>
+    </article>
+
+  </main>
+
+  <!-- 4. FOOTER -->
+  <footer class="footer">
+    <img src="images/CRay.png" alt="King Chimereze Tasie logo" class="footer-logo">
+    <p class="footer-msg">Thanks for stopping by. Let's build something great together.</p>
+
+    <nav class="footer-nav">
+      <a href="port.html">Home</a>
+      <a href="aboutport.html">About</a>
+      <a href="resumeport.html">Resume</a>
+      <a href="serviceport.html">Services</a>
+      <a href="#">Projects</a>
+      <a href="contactport.html">Contact</a>
+    </nav>
+
+    <div class="socials">
+      <a href="#"><img src="images/git.png" alt=""></a>
+      <a href="#"> <img src="images/X.png" alt=""></a>
+      <a href="#">  <img src="images/fb.png" alt=""></a>
+      <a href="#"><img src="images/insta.png" alt=""></a>
+      <a href="#"><img src="images/lin.png" alt=""></a>
+    </div>
+
+    <p class="copy">© 2026 King Chimereze Tasie. All rights reserved.</p>
+  </footer>
+
+  <!-- 5. SCRIPT: opens and closes the phone menu -->
+  <script>
+    const btn = document.getElementById("menuBtn");
+    const nav = document.getElementById("mainNav");
+    btn.addEventListener("click", function () {
+      const open = nav.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open);
+    });
+  </script>
+</body>
+</html>
