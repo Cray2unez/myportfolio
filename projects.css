@@ -1,0 +1,296 @@
+/* Colors in one place */
+:root {
+  --bg: #0b1020;
+  --card: #121a33;
+  --line: #243256;
+  --text: #e8ecf8;
+  --muted: #9aa6c7;
+  --green: #4ade80;
+  --amber: #fbbf24;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.projects {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px 60px;
+}
+
+/* Banner */
+.banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 40px 30px;
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--green);
+  border-radius: 14px;
+  background: linear-gradient(120deg, #101a38, var(--bg));
+}
+.banner-small { margin: 0; color: var(--green); }
+.banner h1 { margin: 6px 0 10px; font-size: clamp(2.4rem, 7vw, 4rem); }
+.banner-desc { margin: 0; max-width: 480px; color: var(--muted); line-height: 1.6; }
+.breadcrumb a { color: var(--green); text-decoration: none; }
+.breadcrumb span { color: var(--muted); }
+
+/* Filter bar */
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 40px 0 20px;
+}
+.toolbar h2 { margin: 0; font-size: 1.4rem; }
+.count {
+  margin-left: 8px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--line);
+  color: var(--green);
+  font-size: 0.85rem;
+}
+.filters { display: flex; gap: 8px; }
+.filter {
+  padding: 8px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+.filter:hover { color: var(--text); }
+.filter.active {
+  background: var(--green);
+  border-color: var(--green);
+  color: #06210f;
+  font-weight: 600;
+}
+
+/* Cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+  transition: transform 0.2s, border-color 0.2s;
+}
+.card:hover { transform: translateY(-4px); border-color: var(--green); }
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  background: var(--line);
+}
+.card-body { padding: 22px; }
+.card h3 { margin: 10px 0 8px; font-size: 1.25rem; }
+.card p { margin: 0 0 16px; color: var(--muted); line-height: 1.6; }
+
+/* Wide featured card */
+.featured { grid-column: 1 / -1; flex-direction: row; }
+.featured img { width: 50%; height: auto; min-height: 280px; }
+.featured .card-body { width: 50%; align-self: center; padding: 30px; }
+
+/* Live / In progress label */
+.status {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 6px;
+  background: rgba(74, 222, 128, 0.15);
+  color: var(--green);
+  font-size: 0.8rem;
+}
+.status.building { background: rgba(251, 191, 36, 0.15); color: var(--amber); }
+
+/* Tech chips */
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 0; list-style: none; }
+.tags li { padding: 4px 12px; border: 1px solid var(--line); border-radius: 6px; font-size: 0.85rem; }
+
+/* Buttons */
+.links { display: flex; gap: 10px; }
+.btn {
+  padding: 9px 18px;
+  border-radius: 8px;
+  background: var(--green);
+  color: #06210f;
+  text-decoration: none;
+  font-weight: 600;
+}
+.btn.ghost { background: transparent; border: 1px solid var(--line); color: var(--text); }
+.btn.ghost:hover { border-color: var(--green); }
+
+/* Used by JavaScript to hide cards */
+.hidden { display: none; }
+
+/* Phones */
+@media (max-width: 700px) {
+  .grid { grid-template-columns: 1fr; }
+  .featured { flex-direction: column; }
+  .featured img, .featured .card-body { width: 100%; }
+  .featured img { min-height: 200px; }
+}
+
+
+img {
+  display: block;
+  max-width: 100%;   /* pictures never get wider than their box */
+}
+
+ul {
+  list-style: none;  /* removes bullet dots */
+}
+
+a:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 4px;
+}
+
+/* STEP 3: HEADER
+   Flex puts logo and links in one row.
+   space-between pushes them to opposite ends. */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 16px 6%;
+  position: sticky;     /* stays at the top when you scroll */
+  top: 0;
+  z-index: 10;          /* keeps it above everything else */
+  background: rgba(10, 15, 26, 0.9);
+  border-bottom: 1px solid var(--line);
+}
+
+.site-logo {
+  height: 56px;
+  width: auto;
+}
+
+.site-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+
+.site-menu a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 1px;
+  padding-bottom: 4px;
+  border-bottom: 3px solid transparent;  /* invisible line so links do not jump */
+  transition: color 0.3s;
+}
+
+.site-menu a:hover,
+.site-menu a[aria-current="page"] {
+  color: var(--green);
+}
+
+/* Only the current page gets the green underline */
+.site-menu a[aria-current="page"] {
+  border-bottom-color: var(--green);
+}
+
+.footer {
+  background: linear-gradient(to bottom, #0b0f14, #1a2a6c);
+  color: white;
+  text-align: center;
+  padding: 50px 20px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.footer-logo {
+  width: 250px;
+ 
+  margin-bottom: 20px;
+}
+
+.footer-text {
+  max-width: 600px;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 30px;
+  font-size: 13px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.footer-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.footer-nav a:hover {
+  color: #4cff2f;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.footer-socials a {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #1e3a8a;
+  border: 2px solid #3b5bb5;
+  color: white;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.3s;
+}
+
+.footer-socials a:hover {
+  transform: translateY(-5px);
+}
+
+.footer-line {
+  width: 70%;
+  max-width: 600px;
+  border: none;
+  border-top: 1px solid #3b5bb5;
+  margin-bottom: 20px;
+}
+
+.footer-copy {
+  font-size: 14px;
+  margin: 5px 0;
+}

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | King Chimereze Tasie</title>
+
+  <link rel="stylesheet" href="projects.css">
+
+</head>
+<body>
+
+  <!-- PASTE your <header> from port.html here.
+       Give the PROJECTS link class="active". -->
+       
+  <header class="site-header">
+    <a href="port.html"><img src="images/CRay.png" alt="My logo" class="site-logo"></a>
+
+    <nav class="site-menu">
+      <a href="port.html">HOME</a>
+      <!-- aria-current marks the page we are on, so the CSS makes it green -->
+      <a href="aboutport.html" >ABOUT</a>
+      <a href="resumeport.html">RESUME</a>
+      <a href="serviceport.html">SERVICES</a>
+      <a href="projects.html">PROJECTS</a>
+      <a href="contactport.html">CONTACT</a>
+    </nav>
+  </header>
+              
+
+  <main class="projects">
+
+    <!-- Banner: title + breadcrumb -->
+    <section class="banner">
+      <div class="banner-text">
+        <p class="banner-small">What I have built</p>
+        <h1>Projects</h1>
+        <p class="banner-desc">Websites and apps I have designed and coded, from first sketch to finished page.</p>
+      </div>
+      <p class="breadcrumb"><a href="port.html">Home</a> / <span>Projects</span></p>
+    </section>
+
+    <!-- Filter buttons -->
+    <section class="toolbar">
+      <h2>All projects <span class="count" id="count">4</span></h2>
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="web">Websites</button>
+        <button class="filter" data-filter="design">Clones</button>
+      </div>
+    </section>
+
+    <!-- Project cards -->
+    <section class="grid">
+
+      <article class="card featured" data-type="web">
+        <img src="project1.png" alt="My portfolio website">
+        <div class="card-body">
+          <span class="status">Live</span>
+          <h3>My Portfolio Website</h3>
+          <p>A dark, responsive portfolio with a hamburger menu on phones, an About page, a Resume page and this Projects page.</p>
+          <ul class="tags">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+          </ul>
+          <div class="links">
+            <a href="port.html" class="btn">View project</a>
+            <a href="#" class="btn ghost">Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="design">
+        <img src="project2.png" alt="Access Bank homepage clone">
+        <div class="card-body">
+          <span class="status building">In progress</span>
+          <h3>Access Bank Homepage</h3>
+          <p>A recreation of the bank's first page with an animated moving background.</p>
+          <ul class="tags">
+            <li>HTML</li><li>CSS</li>
+          </ul>
+          <div class="links">
+            <a href="#" class="btn">View project</a>
+            <a href="#" class="btn ghost">Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="web">
+        <img src="project3.png" alt="Project three">
+        <div class="card-body">
+          <span class="status">Live</span>
+          <h3>Project Three</h3>
+          <p>Write one or two sentences about this project.</p>
+          <ul class="tags">
+            <li>HTML</li><li>CSS</li>
+          </ul>
+          <div class="links">
+            <a href="#" class="btn">View project</a>
+            <a href="#" class="btn ghost">Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="design">
+        <img src="project4.png" alt="Project four">
+        <div class="card-body">
+          <span class="status building">In progress</span>
+          <h3>Project Four</h3>
+          <p>Write one or two sentences about this project.</p>
+          <ul class="tags">
+            <li>HTML</li><li>CSS</li>
+          </ul>
+          <div class="links">
+            <a href="#" class="btn">View project</a>
+            <a href="#" class="btn ghost">Code</a>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <!-- PASTE your <footer> from port.html here
+       (use a <div> inside it, not a <nav>). -->
+        
+<footer class="footer">
+
+  <img src="images/CRay.png" alt="My logo" class="footer-logo">
+
+  <p class="footer-text">
+    Thanks for stopping by! Let's build modern, secure, and scalable web solutions together.
+  </p>
+
+  <div class="footer-nav">
+    <a href="port.html">HOME</a>
+    <a href="aboutport.html">ABOUT</a>
+    <a href="resumeport.html">RESUME</a>
+    <a href="serviceport.html">SERVICES</a>
+    <a href="#projects">PROJECTS</a>
+    <a href="contactport.html">CONTACT</a>
+  </div>
+
+  <div class="footer-socials">
+    <a href="#"><img src="images/git.png" alt=""></a>
+    <a href="#"><img src="images/X.png" alt=""></a>
+    <a href="#"><img src="images/fb.png" alt=""></a>
+    <a href="#"><img src="images/insta.png" alt=""></a>
+    <a href="#"><img src="images/lin.png" alt=""></a>
+  </div>
+
+  <hr class="footer-line">
+
+  <p class="footer-copy">© 2026 King Chimereze Tasie. All Rights Reserved.</p>
+  <p class="footer-copy">Designed &amp; Engineered by <span class="highlight">King Chimereze Tasie</span></p>
+
+</footer>
+
+
+  <script src="projects.js"></script>
+</body>
+</html>
