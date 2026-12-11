@@ -136,7 +136,7 @@ min-height: 40px;
 
 
 
-
+.be,
 
 
 
@@ -309,7 +309,18 @@ margin-top: 70px;
   border-right: 3px solid rgb(129, 129, 224);
   border-radius: 20px;
   cursor: pointer;
+  box-sizing: border-box;
+  overflow: hidden;
 
+}
+
+.picbox img{
+  display: block;
+  width: 100%;
+  height: 100%;
+object-fit: cover; 
+object-position: center top;
+border-radius: 17px;
 }
 
 .picbox:hover{
@@ -328,112 +339,46 @@ margin-top: 70px;
 /* PHONE STYLES: only apply when the screen is 600px wide or less */
 @media (max-width: 600px) {
 
-  body {
-    background-color: rgb(37, 37, 37);
-    overflow-x: hidden;
-    
-  }
-
-  nav {
-    height: auto;
-    flex-wrap: wrap;
-    padding-bottom: 10px;
-  }
-
-  .navim img {
-    width: 150px;
-    padding-left: 15px;
-    padding-top: 10px;
-  }
-
+  
   .burger{
-    display: block;
-  }
-
-  ul {
     display: none;
-    flex-direction: column;
-    position: relative;
-    top: 70px;
-    right: 0;
-    width: 100%;
-  
-    gap: 18px;
-    padding-left: 15px;
-    padding-right: 15px;
-    font-size: 16px;
-    background-color: rgb(10,27,36 );
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+    padding-right: 20px;
   }
 
-  ul.show{
-    display: flex;
-  }
 
-  .sec {
-    height: 700px;
-    margin-top: 60px;
-  }
 
-  .av {
-    margin-top: -640px;
-    margin-left: 30px;
-    width: fit-content;
-    letter-spacing: 1px;
-    margin-bottom: 40px;
-    
-  }
-
-  .ki, .ch, .ta {
-  
-    font-size: 27px;
-    padding-left: 20px;
-    white-space: nowrap;
-  
-
-  }
-
-  p {
-    transform: none;
-    font-size: 14px;
-    padding: 20px 50px;
-    margin-left: 20px;
-    
-  }
-
-  p br {
-    display: none;
-  }
-
-  .roll, .rollblue {
-    display: none;
-  }
-
-  .picbox {
-    width: 240px;
-    height: 180px;
-    margin: 10px  70px;
-  }
 }
 
+
+
+/* explore with its items */
+
 .plore{
-   margin-top: -150px;
+  margin-top: -150px;
 }
 
 .be{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  text-decoration: none;
   width: 150px;
   height: 50px;
   background-color: transparent;
-   border: 2px darkolivegreen solid;
+  border: 2px darkolivegreen solid;
   margin-top: -100px;
-  white-space: Nowrap;
+  white-space: nowrap;
   margin-left: 20px;
   border-radius: 20px;
-   font-size: 13px;
-   font-weight: bold;
+  font-size: 13px;
+  font-weight: bold;
   color: white;
-  
 }
-  
+
 .be:hover{
   background-color: rgb(40, 187, 21);
   color: black;
@@ -441,49 +386,56 @@ margin-top: 70px;
 }
 
 .get{
-   width: 150px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  text-decoration: none;
+  width: 150px;
   height: 50px;
   background-color: rgb(59, 53, 102);
-
+  border: 1px solid white;
   margin-top: -100px;
-  white-space: Nowrap;
+  white-space: nowrap;
   margin-left: 80px;
   border-radius: 20px;
-   font-size: 13px;
-   font-weight: bold;
+  font-size: 13px;
+  font-weight: bold;
   color: white;
- 
-  border: 1px solid white;
 }
 
 .get:hover{
   background-color: rgb(170, 170, 14);
-    transform: scale(1.1);
-
+  transform: scale(1.1);
 }
 
-
-
 .ree{
-   width: 150px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  text-decoration: none;
+  width: 150px;
   height: 50px;
   background-color: transparent;
   border: 2px darkolivegreen solid;
   margin-top: -100px;
-  white-space: Nowrap;
+  white-space: nowrap;
   margin-left: 80px;
   border-radius: 20px;
-   font-size: 13px;
-   font-weight: bold;
+  font-size: 13px;
+  font-weight: bold;
   color: white;
-
 }
 
 .ree:hover{
   background-color: rgb(170, 170, 14);
-    transform: scale(1.1);
-
+  transform: scale(1.1);
 }
+
+
+
+
 
 
 .connect{
@@ -619,4 +571,204 @@ margin-top: 70px;
 .highlight {
   color: #4cff2f;
   font-weight: bold;
+}
+
+
+
+
+/* ===== TABLETS + PHONES (1024px or smaller) ===== */
+@media (max-width: 1024px) {
+
+  html, body {
+    overflow-x: hidden;
+  }
+
+  body {
+    padding-top: 70px;
+    background: linear-gradient(to top, rgb(43, 9, 9), rgb(19, 19, 59));
+  }
+
+  /* ---- NAV + HAMBURGER ---- */
+  body nav {
+    height: 70px;
+    padding: 0 15px;
+    box-sizing: border-box;
+    z-index: 1000;
+  }
+
+  body .navim img {
+    height: 40px;
+    width: auto;
+    padding: 0;
+  }
+
+  body .burger {
+    display: block;
+    padding: 0;
+    font-size: 30px;
+    line-height: 1;
+  }
+
+  body #menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    margin: 0;
+    padding: 10px 0;
+    gap: 0;
+    box-sizing: border-box;
+    text-align: center;
+    background-color: rgb(10, 27, 36);
+  }
+
+  body #menu.show {
+    display: flex;
+  }
+
+  body #menu li {
+    padding: 14px 0;
+    animation: none;
+  }
+
+  /* ---- HIDE DESKTOP DECORATIONS ---- */
+  body .sec,
+  body .roll,
+  body .rollblue,
+  body br {
+    display: none;
+  }
+
+  /* ---- HERO TEXT ---- */
+  body .av {
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    width: fit-content;
+    max-width: 90%;
+    min-height: 0;
+    margin: 25px auto 10px;
+    padding: 8px 14px;
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  body .av h3 {
+    margin: 0;
+  }
+
+  body .name {
+    text-align: center;
+  }
+
+  body .ki, body .ch, body .ta {
+    display: block;
+    padding: 0;
+    text-align: center;
+    font-size: clamp(2.2rem, 10vw, 4rem);
+    line-height: 1.15;
+  }
+
+  body .spec {
+    margin: 10px 0 0;
+    padding: 0 20px 10px;
+    text-align: center;
+  }
+
+  body .spec h3, body .spec h2 {
+    margin: 0 0 6px;
+    font-size: 20px;
+  }
+
+  body .tex {
+    margin: 0 auto;
+    padding: 10px 22px;
+    font-size: 15px;
+    line-height: 1.7;
+    letter-spacing: 0.5px;
+    text-align: center;
+  }
+
+  /* ---- PICTURE ---- */
+  body .picbox {
+    box-sizing: border-box;
+    width: 85%;
+    max-width: 380px;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    margin: 25px auto;
+    overflow: hidden;
+  }
+
+  body .picbox img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+  }
+
+  /* ---- BUTTONS ---- */
+  body .plore {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    margin: 0;
+    padding: 10px 20px;
+  }
+
+  body .be, body .get, body .ree {
+    display: flex;
+    width: 100%;
+    max-width: 300px;
+    margin: 0;
+  }
+
+  /* ---- CONNECT + SOCIALS ---- */
+  body .connect {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: auto;
+    height: auto;
+    margin: 10px 20px 30px;
+    padding-top: 10px;
+  }
+
+  body .ct {
+    margin: 0 0 12px;
+    padding: 0;
+  }
+
+  body .hero-socialss {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    margin: 0;
+  }
+
+  /* ---- FOOTER ---- */
+  body .footer {
+    margin-top: 0;
+    padding: 40px 20px 25px;
+  }
+
+  body .footer-logo {
+    width: 150px;
+  }
+
+  body .footer-text {
+    font-size: 15px;
+  }
+}
+
+/* ===== SMALL PHONES (480px or smaller) ===== */
+@media (max-width: 480px) {
+  body .av { font-size: 8px; letter-spacing: 0; }
+  body .tex { font-size: 14px; }
+  body .spec h3, body .spec h2 { font-size: 17px; }
+  body .picbox { width: 90%; }
 }

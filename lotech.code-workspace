@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "../lotech"
+		},
+		{
+			"path": "../access"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../NOde"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "portfolio"
+	}
+}
