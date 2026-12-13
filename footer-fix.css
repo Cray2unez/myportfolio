@@ -1,0 +1,48 @@
+/* Footer links: always spaced, and they wrap onto a new line if needed */
+footer .footer-nav,
+footer nav.footer-nav {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
+  gap: 12px 22px !important;
+  width: 100% !important;
+  padding: 0 10px !important;
+  margin: 0 0 30px !important;
+}
+
+footer .footer-nav a {
+  display: inline-block !important;
+  width: auto !important;
+  padding: 4px 0 !important;
+  border: none !important;
+  font-size: 14px !important;
+  letter-spacing: 0.5px;
+}
+
+/* Social icons: same size in every circle */
+footer .footer-socials,
+footer .socials {
+  display: flex !important;
+  justify-content: center !important;
+  gap: 14px !important;
+}
+
+footer .footer-socials a,
+footer .socials a {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 50px !important;
+  height: 50px !important;
+  overflow: hidden !important;
+  border-radius: 50% !important;
+}
+
+footer .footer-socials img,
+footer .socials img {
+  width: 26px !important;
+  height: 26px !important;
+  object-fit: contain !important;
+  border-radius: 50% !important;
+}
