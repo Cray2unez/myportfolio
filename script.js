@@ -203,12 +203,12 @@
 
 
 // // FOR THE HAMBURGER INTERACTIVITY
-// // let burger = document.getElementById("burger");
-// // let menu = document.getElementById("menu");
+let burger = document.getElementById("burger");
+ let menu = document.getElementById("menu");
 
-// // burger . addEventListener("click", function () {
-// //     menu.classList.toggle("show");
-// // });
+ burger . addEventListener("click", function () {
+    menu.classList.toggle("show");
+ });
 
 
 

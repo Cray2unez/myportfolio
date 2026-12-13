@@ -771,4 +771,8 @@ border-radius: 17px;
   body .tex { font-size: 14px; }
   body .spec h3, body .spec h2 { font-size: 17px; }
   body .picbox { width: 90%; }
+  .footer-nav{
+    gap: 10px;
+    font-size: 10px;
+  }
 }

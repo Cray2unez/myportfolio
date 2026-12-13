@@ -24,19 +24,20 @@
 <body>
 
   <!-- STEP 2: HEADER (logo on the left, links on the right) -->
-  <header class="site-header">
-    <a href="index.html"><img src="images/CRay.png" alt="My logo" class="site-logo"></a>
+ <header class="site-header">
+  <a href="index.html"><img src="images/CRay.png" alt="My logo" class="site-logo"></a>
 
-    <nav class="site-menu">
-      <a href="index.html">HOME</a>
-      <!-- aria-current marks the page we are on, so the CSS makes it green -->
-      <a href="aboutport.html" aria-current="page">ABOUT</a>
-      <a href="resumeport.html">RESUME</a>
-      <a href="serviceport.html">SERVICES</a>
-      <a href="port.html#projects">PROJECTS</a>
-      <a href="contactport.html">CONTACT</a>
-    </nav>
-  </header>
+  <nav class="site-menu" id="menu">
+    <a href="index.html">HOME</a>
+    <a href="aboutport.html" aria-current="page">ABOUT</a>
+    <a href="resumeport.html">RESUME</a>
+    <a href="serviceport.html">SERVICES</a>
+    <a href="projects.html">PROJECTS</a>
+    <a href="contactport.html">CONTACT</a>
+  </nav>
+
+  <div class="burger" id="burger" role="button" aria-label="Open menu">&#9776;</div>
+</header>
 
   <main>
 
@@ -54,7 +55,7 @@
 
       <figure class="portrait">
         <!-- Change photo.jpg to your picture's real name -->
-        <img src="photo.jpg" alt="King Chimereze Tasie">
+        <img src="images/profile.jpeg" alt="King Chimereze Tasie">
         <figcaption class="badge">Open to hire and web projects</figcaption>
       </figure>
 
@@ -71,7 +72,7 @@
 
         <!-- Quick facts: a label and a value on each row -->
         <dl class="specs">
-          <div class="spec-row"><dt>LANGUAGES</dt><dd>English</dd><dd>French</dd></div>
+          <div class="spec-row"><dt>LANGUAGES</dt><dd>English </dd></div>
           <div class="spec-row"><dt>LOCATION</dt><dd>Port Harcourt , Rivers State, Nigeria</dd></div>
           <div class="spec-row"><dt>PHONE</dt><dd>+234 9138499647</dd></div>
           <div class="spec-row"><dt>EMAIL</dt><dd>ktasie6@gmail.com</dd></div>
@@ -168,7 +169,7 @@
       <a href="aboutport.html">ABOUT</a>
       <a href="resumeport.html">RESUME</a>
       <a href="serviceport.html">SERVICES</a>
-      <a href="port.html#projects">PROJECTS</a>
+      <a href="projects.html ">PROJECTS</a>
       <a href="contactport.html">CONTACT</a>
     </div>
 
@@ -176,7 +177,7 @@
       <a href="#" aria-label="GitHub"><img src="images/git.png" alt=""></a>
       <a href="#" aria-label="X"><img src="images/X.png" alt=""></a>
       <a href="#" aria-label="Facebook"><img src="images/fb.png" alt=""></i></a>
-      <a href="#" aria-label="Instagram"><img src="images/insta.png" alt=""></a>
+      <a href="https://www.tiktok.com/@cray2unez?_r=1&_t=ZS-9CB2cfjDI86" aria-label="tiktok"><img src="images/tik.png" alt=""></a>
       <a href="#" aria-label="LinkedIn"><img src="images/lin.png" alt=""></a>
     </div>
 
@@ -186,6 +187,8 @@
     <p class="footer-copy">Designed &amp; Engineered by <span class="highlight">King Chimereze Tasie</span></p>
 
   </footer>
+
+  <script src="script.js"></script>
 
 </body>
 </html>

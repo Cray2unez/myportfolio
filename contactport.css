@@ -1,0 +1,269 @@
+:root {
+  --bg: #0b1020;
+  --panel: #101a38;
+  --line: #243256;
+  --text: #e8ecf8;
+  --muted: #9aa6c7;
+  --green: #4ade80;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+/* ===== NAV FIX: overrides anything coming from port.css ===== */
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+body header.site-header {
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  position: relative !important;
+  width: 100% !important;
+  height: 100px !important;
+  margin: 0 !important;
+  padding: 14px 40px !important;
+  background: #0b1020 !important;
+  box-sizing: border-box !important;
+  border-bottom: 1px solid rgb(161, 159, 159);
+}
+
+body header.site-header .site-logo {
+  display: block !important;
+  position: static !important;
+  height: 60px !important;
+  width: auto !important;
+  max-width: none !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+body header.site-header .site-menu {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  gap: 28px !important;
+  position: static !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: none !important;
+  box-shadow: none !important;
+}
+
+body header.site-header .site-menu a {
+  padding: 0 !important;
+  background: none !important;
+  color: #b4b5b8 !important;
+  text-decoration: none !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+}
+
+body header.site-header .site-menu a:hover,
+body header.site-header .site-menu a[aria-current="page"] {
+  color: #4ade80 !important;
+}
+
+/* Phones */
+@media (max-width: 800px) {
+  body header.site-header {
+    flex-direction: column !important;
+    gap: 14px !important;
+    padding: 14px 20px !important;
+  }
+  body header.site-header .site-menu {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 14px !important;
+  }
+}
+
+/* ----- Page width ----- */
+.contact {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 50px 20px 70px;
+}
+
+/* ----- Intro ----- */
+.intro { max-width: 700px; margin-bottom: 50px; }
+.availability {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--green);
+}
+.intro h1 {
+  margin: 0 0 16px;
+  font-size: clamp(2rem, 6vw, 3.4rem);
+  line-height: 1.15;
+}
+.intro-text { margin: 0; color: var(--muted); font-size: 1.1rem; line-height: 1.6; }
+
+/* ----- Two columns ----- */
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;   /* left is smaller, right is bigger */
+  gap: 30px;
+  align-items: start;
+}
+
+/* ----- Dark info panel ----- */
+.info-panel {
+  padding: 34px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--panel);
+}
+.info-panel h2, .info-panel h3 { margin: 0 0 22px; }
+.info-panel h3 { margin-top: 34px; font-size: 1rem; }
+.info-row {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+.info-label { display: block; margin-bottom: 4px; color: var(--muted); font-size: 0.85rem; }
+.info-row a { color: var(--green); text-decoration: none; word-break: break-word; }
+.info-row p { margin: 0; }
+
+.social-links { display: flex; flex-wrap: wrap; gap: 10px; }
+.social-links a {
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--text);
+  text-decoration: none;
+}
+.social-links a:hover { border-color: var(--green); color: var(--green); }
+
+/* ----- Light form card ----- */
+.form-card {
+  padding: 34px;
+  border-radius: 16px;
+  background: #f5f7fc;
+  color: #14213d;
+}
+.form-card h2 { margin: 0 0 24px; }
+
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.field { margin-bottom: 18px; }
+.field label { display: block; margin-bottom: 6px; font-weight: 600; font-size: 0.9rem; }
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #c9d2e8;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #14213d;
+  font: inherit;
+}
+.field textarea { resize: vertical; }
+
+/* Green ring when you click inside a box */
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.25);
+}
+
+.form-card button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #16a34a;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.form-card button:hover { background: #15803d; }
+
+
+
+.footer {
+  background: linear-gradient(to bottom, #0b0f14, #1a2a6c);
+  color: white;
+  text-align: center;
+  padding: 50px 20px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.footer-logo {
+  width: 250px;
+ 
+  margin-bottom: 20px;
+}
+
+.footer-text {
+  max-width: 600px;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.footer-socials { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 34px; }
+.footer-socials a {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  padding: 7px 18px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  transition: border-color 0.2s, color 0.2s;
+  width: 70px;
+  height: 70px;
+}
+  .footer-nav a{
+    color: white;
+    text-decoration: none;
+   line-height: 2;
+   letter-spacing: 2px;
+   padding-left: 5px;
+  }
+
+.footer-socials img{
+  width: 40px;
+}
+.footer-socials a:hover { border-color: var(--green); color: var(--green); }
+
+/* ----- Phones ----- */
+@media (max-width: 800px) {
+  .contact-layout { grid-template-columns: 1fr; }  /* stack them */
+  .field-row { grid-template-columns: 1fr; }
+  body .site-header { flex-direction: column; gap: 12px; }
+  body .site-menu { flex-wrap: wrap; justify-content: center; gap: 16px; }
+  .footer-nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+  }
+}

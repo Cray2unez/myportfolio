@@ -464,3 +464,110 @@ display: flex;
 
  
 }
+
+
+/* Burger is hidden on big screens */
+.burger {
+  display: none;
+  color: var(--text);
+  font-size: 30px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* ===== TABLETS + PHONES (900px or smaller) ===== */
+@media (max-width: 900px) {
+
+  /* Header + burger menu */
+  .site-header {
+    flex-wrap: nowrap;
+    padding: 12px 5%;
+  }
+
+  .site-logo {
+    height: 40px;
+  }
+
+  .burger {
+    display: block;
+  }
+
+  .site-menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    gap: 0;
+    padding: 10px 0;
+    text-align: center;
+    background: var(--ink);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .site-menu.show {
+    display: flex;
+  }
+
+  .site-menu a {
+    padding: 14px 0;
+  }
+
+  /* Intro */
+  .intro {
+    padding: 50px 6% 20px;
+  }
+
+  /* Bio: photo on top, text underneath */
+  .bio {
+    grid-template-columns: 1fr;
+    gap: 50px;
+    padding: 30px 6% 60px;
+  }
+
+  .portrait {
+    width: 88%;
+    max-width: 380px;
+  }
+
+  /* Quick facts: label on top, value below */
+  .spec-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .spec-row dd {
+    overflow-wrap: break-word;
+  }
+
+  /* Other sections */
+  .skills-band,
+  .hobbies {
+    padding: 60px 6%;
+  }
+
+  .cta {
+    margin: 0;
+    padding: 20px 6% 60px;
+  }
+
+  .cta-button {
+    width: fit-content;
+  }
+}
+
+/* ===== SMALL PHONES (480px or smaller) ===== */
+@media (max-width: 480px) {
+  .ring-card {
+    width: 140px;
+  }
+
+  .footer-logo {
+    width: 180px;
+  }
+
+  .footer-nav{
+    gap: 10px;
+  }
+}

@@ -4,9 +4,9 @@
   <meta charset="UTF-8"> 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Projects | King Chimereze Tasie</title>
-  <link rel="stylesheet" href="favi">
 
   <link rel="stylesheet" href="projects.css">
+  <link rel="stylesheet" href="nav.css">
 
 </head>
 <body>
@@ -15,7 +15,7 @@
   <header class="site-header">
     <a href="index.html"><img src="images/CRay.png" alt="My logo" class="site-logo"></a>
 
-    <nav class="site-menu">
+    <nav class="site-menu"  id="menu">
       <a href="index.html">HOME</a>
       <!-- aria-current marks the page we are on, so the CSS makes it green -->
       <a href="aboutport.html" >ABOUT</a>
@@ -24,6 +24,8 @@
       <a href="projects.html">PROJECTS</a>
       <a href="contactport.html">CONTACT</a>
     </nav>
+
+    <button  class="burger"  id="burger" type="button"  aria-label="Open menu"> &#9776; </button>
   </header>
               
 
@@ -53,7 +55,7 @@
     <section class="grid">
 
       <article class="card featured" data-type="web">
-        <img src="project1.png" alt="My portfolio website">
+        <img src="images/CRay.png" alt="My portfolio website">
         <div class="card-body">
           <span class="status">Live</span>
           <h3>My Portfolio Website</h3>
@@ -68,8 +70,10 @@
         </div>
       </article>
 
+
+      <!-- ACCESS BANK CLONE -->
       <article class="card" data-type="design">
-        <img src="project2.png" alt="Access Bank homepage clone">
+        <img src="images/accessbank2.png" alt="Access Bank homepage clone">
         <div class="card-body">
           <span class="status building">In progress</span>
           <h3>Access Bank Homepage</h3>
@@ -84,23 +88,26 @@
         </div>
       </article>
 
+
+
+      <!-- AMBASSADORS INTERNATIONAL -->
       <article class="card" data-type="web">
-        <img src="project3.png" alt="Project three">
+        <img src="images/seal.jpeg" alt="Project three">
         <div class="card-body">
           <span class="status">Live</span>
-          <h3>Project Three</h3>
+          <h3>Ambassadors of Jesus  Ministries International </h3>
           <p>.</p>
           <ul class="tags">
             <li>HTML</li><li>CSS</li>
           </ul>
           <div class="links">
-            <a href="#" class="btn">View project</a>
+            <a href="#" class="btn">View project</a> 
             <a href="#" class="btn ghost">Code</a>
           </div>
         </div>
       </article>
 
-      <article class="card" data-type="design">
+      <!-- <article class="card" data-type="design">
         <img src="project4.png" alt="Project four">
         <div class="card-body">
           <span class="status building">In progress</span>
@@ -114,47 +121,40 @@
             <a href="#" class="btn ghost">Code</a>
           </div>
         </div>
-      </article>
+      </article> -->
 
     </section>
   </main>
 
   <!-- PASTE your <footer> from port.html here
        (use a <div> inside it, not a <nav>). -->
-        
-<footer class="footer">
+   
+  <!-- 4. FOOTER -->
+  <footer class="footer">
+    <img src="images/CRay.png" alt="King Chimereze Tasie logo" class="footer-logo">
+    <p class="footer-msg">Thanks for stopping by. Let's build something great together.</p>
 
-  <img src="images/CRay.png" alt="My logo" class="footer-logo">
+    <nav class="footer-nav">
+      <a href="index.html">Home</a>
+      <a href="aboutport.html">About</a>
+      <a href="resumeport.html">Resume</a>
+      <a href="serviceport.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="contactport.html">Contact</a>
+    </nav>
 
-  <p class="footer-text">
-    Thanks for stopping by! Let's build modern, secure, and scalable web solutions together.
-  </p>
+    <div class="socials">
+      <a href="#"><img src="images/git.png" alt=""></a>
+      <a href="#"> <img src="images/X.png" alt=""></a>
+      <a href="#">  <img src="images/fb.png" alt=""></a>
+      <a href="https://www.tiktok.com/@cray2unez?_r=1&_t=ZS-9CB2cfjDI86"><img src="images/tik.png" alt=""></a>
+      <a href="#"><img src="images/lin.png" alt=""></a>
+    </div>
 
-  <div class="footer-nav">
-    <a href="index.html">HOME</a>
-    <a href="aboutport.html">ABOUT</a>
-    <a href="resumeport.html">RESUME</a>
-    <a href="serviceport.html">SERVICES</a>
-    <a href="#projects">PROJECTS</a>
-    <a href="contactport.html">CONTACT</a>
-  </div>
+    <p class="copy">© 2026 King Chimereze Tasie. All rights reserved.</p>
+  </footer>
 
-  <div class="footer-socials">
-    <a href="#"><img src="images/git.png" alt=""></a>
-    <a href="#"><img src="images/X.png" alt=""></a>
-    <a href="#"><img src="images/fb.png" alt=""></a>
-    <a href="#"><img src="images/insta.png" alt=""></a>
-    <a href="#"><img src="images/lin.png" alt=""></a>
-  </div>
-
-  <hr class="footer-line">
-
-  <p class="footer-copy">© 2026 King Chimereze Tasie. All Rights Reserved.</p>
-  <p class="footer-copy">Designed &amp; Engineered by <span class="highlight">King Chimereze Tasie</span></p>
-
-</footer>
-
-
-  <script src="projects.js"></script>
+<script src="projects.js"></script>
+<script src="nav.js"></script>
 </body>
 </html>
